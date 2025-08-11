@@ -1,0 +1,68 @@
+.app-container {
+  background-image: url('./assets/flat-lay-notebook-with-list-desk.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+
+  /* Centrare continut */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+.todo-box {
+  background-color: rgba(0, 0, 0, 0.6); /* semi-transparent */
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+  max-width: 600px;
+  width: 90%;
+  text-align: center;
+}
+
+.todo-box input[type="text"] {
+  padding: 8px;
+  width: 70%;
+  border: none;
+  border-radius: 5px;
+}
+
+.todo-box button {
+  padding: 8px 12px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+}
+
+.todo-box button:hover {
+  background-color: #45a049;
+}
+
+.todo-box ul {
+  margin-top: 20px;
+  list-style: none;
+  padding-left: 0;
+}
+
+.todo-box li {
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.todo-box li button {
+  background-color: red;
+}
+
+.todo-box li button:hover {
+  background-color: darkred;
+}
